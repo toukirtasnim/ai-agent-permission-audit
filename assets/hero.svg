@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="AI Agent Permission Audit: list what your AI agents can do, get a READY or NOT READY verdict. The risky example scores 12 errors and 9 warnings.">
+  <rect width="1200" height="630" fill="#0f2e2b"/>
+  <rect x="64" y="64" width="1072" height="502" rx="24" fill="#ffffff"/>
+  <text x="104" y="140" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="44" font-weight="800" fill="#0f2e2b">AI Agent Permission Audit</text>
+  <text x="104" y="184" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="22" fill="#4b5f5c">What can your agents actually do? 5-minute demo, ~15-minute first inventory.</text>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#0f2e2b">
+    <rect x="104" y="216" width="560" height="250" rx="14" fill="#eef4f2"/>
+    <text x="128" y="258">support-bot delete crm           prod *</text>
+    <text x="128" y="300">support-bot send   email         prod all</text>
+    <text x="128" y="342">billing-bot spend  payments      prod *</text>
+    <text x="128" y="384">deploy-bot  admin  cloud-console prod everything</text>
+    <text x="128" y="426" fill="#b3261e">no approval · shared credentials · no owner</text>
+  </g>
+  <g font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+    <text x="712" y="262" font-size="21" fill="#4b5f5c">RISKY EXAMPLE VERDICT</text>
+    <text x="712" y="330" font-size="64" font-weight="800" fill="#b3261e">NOT READY</text>
+    <text x="712" y="382" font-size="23" fill="#0f2e2b">12 errors · 9 warnings · 4 agents</text>
+    <text x="712" y="420" font-size="23" fill="#0f2e2b">Worst agent: risk 100/100</text>
+    <text x="712" y="458" font-size="23" fill="#0e7c66">Clean example: READY, exit 0</text>
+  </g>
+  <text x="104" y="530" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="20" fill="#4b5f5c">CSV or JSON in · no SDK, no sign-up, nothing uploaded · Python standard library only</text>
+</svg>

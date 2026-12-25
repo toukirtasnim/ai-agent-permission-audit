@@ -1,0 +1,4 @@
+agent,owner,tool,action,scope,environment,approval_required,credential,expires_or_review_date,notes
+invoice-reader,finance-team,billing-api,read,invoices:2026,prod,no,dedicated,2027-06-30,Read-only monthly reporting
+docs-helper,ops-team,docs,write,docs:drafts,staging,no,dedicated,2027-06-30,Drafts only never publishes
+mail-approver,comms-team,email,send,customers:opted-in,prod,yes,dedicated,2027-06-30,Human approves every send

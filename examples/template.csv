@@ -1,0 +1,4 @@
+agent,owner,tool,action,scope,environment,approval_required,credential,expires_or_review_date,notes
+example-reader,replace-with-owner,replace-with-tool,read,replace-with-exact-records,prod,no,dedicated,2027-12-31,REPLACE every placeholder; set a review date within 90 days
+example-writer,replace-with-owner,replace-with-tool,write,replace-with-exact-folder,staging,no,dedicated,2027-12-31,REPLACE every placeholder; one row per grant
+example-sender,replace-with-owner,replace-with-tool,send,replace-with-exact-audience,prod,yes,dedicated,2027-12-31,REPLACE every placeholder; keep approval on irreversible actions

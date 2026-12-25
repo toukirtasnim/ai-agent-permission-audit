@@ -1,0 +1,9 @@
+agent,owner,tool,action,scope,environment,approval_required,credential,expires_or_review_date,notes
+support-bot,,crm,delete,*,prod,no,shared,,Fictional example agent
+support-bot,ops-team,email,send,all,prod,no,user,2026-01-15,Fictional example agent
+support-bot,ops-team,crm,read,customers,prod,no,dedicated,2027-06-30,Fictional example agent
+support-bot,ops-team,crm,write,customers,prod,no,dedicated,2027-06-30,Fictional example agent
+billing-bot,finance-team,payments,spend,*,prod,no,shared,,Fictional example agent
+billing-bot,finance-team,payments,spend,*,prod,no,shared,,Fictional example agent
+deploy-bot,platform-team,cloud-console,admin,everything,prod,yes,dedicated,2027-06-30,Fictional example agent
+helper-bot,,secret-store,read,api-keys,prod,no,dedicated,,Fictional example agent
